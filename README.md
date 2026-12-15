@@ -20,6 +20,3 @@ A Streamlit chatbot that classifies a customer's message into an intent (greetin
 pip install -r requirements.txt
 streamlit run chatbot.py
 ```
-
-## Live demo
-Add the link after deploying.
