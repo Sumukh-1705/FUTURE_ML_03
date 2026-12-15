@@ -1,26 +1,25 @@
-# Future Support AI (Local ML Edition) 🤖
+# Customer Support Chatbot
 
-A secure, locally hosted customer support chatbot powered by Scikit-Learn. 
-This project demonstrates how to build an intelligent NLP agent without relying on external APIs or cloud costs.
+A Streamlit chatbot that classifies a customer's message into an intent (greeting, password, shipping, refund, contact, goodbye) and replies from a fixed FAQ response list.
 
-## 🚀 Features
-- **Local Intelligence:** Uses Logistic Regression and TF-IDF to process natural language locally.
-- **Zero Latency:** Responses are instant (0.00s latency) as no API calls are made.
-- **Privacy Focused:** No user data leaves the local machine.
-- **Professional UI:** Custom-styled Streamlit interface with a clean, "iMessage-style" design.
+## How it works
+- Word and character TF-IDF features with Logistic Regression.
+- 90 hand-written example phrases (15 per intent).
+- Order IDs such as `ORD12345` are detected with a pattern match.
+- Messages below 0.4 confidence get a fallback reply.
 
-## 🛠️ Tech Stack
-- **Python** (Logic)
-- **Streamlit** (Frontend/UI)
-- **Scikit-Learn** (Machine Learning Model)
-- **Pandas** (Data Handling)
+## Evaluation
+5-fold cross-validation accuracy: about 90% on the hand-written phrases. This is a small dataset, so real-world accuracy is likely lower.
 
-## 📂 Project Structure
-- `chatbot.py`: The main application code.
-- `customer_support.csv`: The training dataset for the chatbot.
-- `requirements.txt`: List of dependencies.
+## Limitations
+- No live order database; contact details are placeholders.
+- Some off-topic messages are misclassified (for example, "tell me a joke").
 
-## 📦 How to Run
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git](https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git)
+## Run
+```
+pip install -r requirements.txt
+streamlit run chatbot.py
+```
+
+## Live demo
+Add the link after deploying.

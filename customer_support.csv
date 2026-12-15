@@ -1,22 +1,91 @@
 text,category
-Hi,greeting
-Hello there,greeting
-Good morning,greeting
-Is anyone available?,greeting
-I forgot my password,reset_password
-How do I reset my login?,reset_password
-I cannot login to my account,reset_password
-Change my password please,reset_password
-Where is my order?,shipping
-Track my package,shipping
-When will my delivery arrive?,shipping
-Shipping status,shipping
-I want a refund,refund
-Return this item,refund
-Can I get my money back?,refund
-I need to speak to support,contact
-Call customer service,contact
-Phone number for help,contact
-Bye,goodbye
-See you later,goodbye
-Thanks for the help,goodbye
+hi,greeting
+hello,greeting
+hey,greeting
+hello there,greeting
+good morning,greeting
+good evening,greeting
+good afternoon,greeting
+hi team,greeting
+hey there,greeting
+is anyone available,greeting
+is anyone there,greeting
+"hi, i need some help",greeting
+"hello, can you help me",greeting
+greetings,greeting
+hey bot,greeting
+i forgot my password,reset_password
+how do i reset my password,reset_password
+i cannot login to my account,reset_password
+change my password please,reset_password
+password reset link,reset_password
+i am locked out of my account,reset_password
+unable to sign in,reset_password
+my password is not working,reset_password
+reset my login,reset_password
+can't access my account,reset_password
+how to change password,reset_password
+login failed,reset_password
+forgot login details,reset_password
+sign in problem,reset_password
+i did not get the password reset email,reset_password
+where is my order,shipping
+track my package,shipping
+when will my delivery arrive,shipping
+shipping status,shipping
+my parcel has not arrived,shipping
+track order,shipping
+delivery is late,shipping
+has my order been shipped,shipping
+how long does shipping take,shipping
+where is my parcel,shipping
+i want to track my shipment,shipping
+order status,shipping
+delivery time,shipping
+my package is delayed,shipping
+when will i receive my item,shipping
+i want a refund,refund
+return this item,refund
+can i get my money back,refund
+refund please,refund
+how do i return a product,refund
+i received a damaged item,refund
+cancel and refund my payment,refund
+refund status,refund
+where is my refund,refund
+i want to return my purchase,refund
+money back,refund
+what is your return policy,refund
+"wrong item delivered, i want to return it",refund
+"i was charged twice, refund me",refund
+exchange or return,refund
+i need to speak to support,contact
+call customer service,contact
+phone number for help,contact
+contact support,contact
+i want to talk to a human,contact
+connect me to an agent,contact
+support email,contact
+how can i contact you,contact
+talk to a real person,contact
+customer care number,contact
+i want to speak with someone,contact
+email address for support,contact
+escalate my issue,contact
+can someone call me,contact
+get me a representative,contact
+bye,goodbye
+goodbye,goodbye
+see you later,goodbye
+thanks for the help,goodbye
+thank you,goodbye
+thanks a lot,goodbye
+that is all,goodbye
+no more questions,goodbye
+bye bye,goodbye
+see you,goodbye
+"thanks, bye",goodbye
+have a nice day,goodbye
+i am done,goodbye
+"great, thank you",goodbye
+ok thanks,goodbye
